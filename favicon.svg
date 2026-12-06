@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="笑冠大鑑">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B8292F" />
+      <stop offset="100%" stop-color="#7B171D" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6DF9F" />
+      <stop offset="100%" stop-color="#C6963B" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)" />
+  <rect x="4" y="4" width="56" height="56" rx="11" fill="none" stroke="url(#gold)" stroke-opacity="0.45" stroke-width="1.5" />
+  <!-- Crown -->
+  <path d="M21 20 L25 12 L32 17 L39 12 L43 20 Z" fill="url(#gold)" />
+  <!-- Stand Mic -->
+  <rect x="27" y="24" width="10" height="16" rx="5" fill="#FFFDF8" />
+  <line x1="27.5" y1="29" x2="36.5" y2="29" stroke="#B8292F" stroke-width="1.4" />
+  <line x1="27.5" y1="33" x2="36.5" y2="33" stroke="#B8292F" stroke-width="1.4" />
+  <path d="M23 34 C23 41 41 41 41 34" fill="none" stroke="url(#gold)" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="32" y1="40.5" x2="32" y2="51" stroke="url(#gold)" stroke-width="2.6" stroke-linecap="round" />
+  <line x1="24" y1="51.5" x2="40" y2="51.5" stroke="url(#gold)" stroke-width="3" stroke-linecap="round" />
+</svg>
