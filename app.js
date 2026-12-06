@@ -723,10 +723,10 @@
   }
 
   function getQuizRank(score) {
-    if (score >= 9) return { title: "笑冠マスター（殿堂入り）", comment: "主要賞レースの歴史を隅々まで把握する圧倒的なお笑い博士です。" };
-    if (score >= 7) return { title: "賞レース評論家", comment: "M-1・R-1・KOCから最新大会まで高い解像度で押さえています。" };
-    if (score >= 4) return { title: "寄席ファン", comment: "名勝負の記憶がしっかり残っています。アーカイブで他年代もチェック！" };
-    return { title: "お笑い見習い", comment: "年別アーカイブと公式ネタ動画シアターを巡って王者たちを味わってみましょう。" };
+    if (score >= 9) return { title: "笑冠マスター（殿堂入り）", comment: "主要賞レースの歴史を把握しているお笑い博士" };
+    if (score >= 7) return { title: "賞レース評論家", comment: "M-1・R-1・KOCから最新大会まで押さえている" };
+    if (score >= 4) return { title: "寄席ファン", comment: "名勝負の記憶が残っている。アーカイブで他年代も確認" };
+    return { title: "お笑い見習い", comment: "年別アーカイブと公式ネタ動画シアターで王者たちを確認" };
   }
 
   function renderQuiz() {
@@ -865,7 +865,7 @@
       `
       : `
         <div class="gp-podium">
-          <div style="font-size:0.84rem;color:var(--ink-secondary);margin-bottom:6px;">公式チャンネル単体ネタ動画の直接埋込がない大会です。YouTube検索から関連動画を探せます。</div>
+          <div style="font-size:0.84rem;color:var(--ink-secondary);margin-bottom:6px;">公式チャンネル単体のネタ動画を直接埋込できない大会。YouTube検索から関連動画を探せる</div>
           <a class="yt-direct-link" href="${getYouTubeSearchUrl(ed.searchQuery || `${ed.winner} ${c.shortName} ネタ`)}" target="_blank" rel="noopener noreferrer">YouTubeで「${escapeHtml(ed.searchQuery || `${ed.winner} ネタ`)}」を検索 ↗</a>
         </div>
       `;
