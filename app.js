@@ -407,7 +407,7 @@
     if (filtered.length === 0) {
       output.innerHTML = `
         <div class="empty-state">
-          <p>条件に一致する大会データが見つかりませんでした。</p>
+          <p>条件に一致する大会データは無い</p>
           <button type="button" class="btn btn-secondary btn-sm" id="empty-reset-btn">絞り込み条件をリセット</button>
         </div>
       `;
@@ -534,7 +534,7 @@
     if (countEl) countEl.textContent = `${items.length}本`;
 
     if (items.length === 0) {
-      listEl.innerHTML = `<div class="empty-state">該当動画がありません。</div>`;
+      listEl.innerHTML = `<div class="empty-state">該当する動画は無い</div>`;
       return;
     }
 
