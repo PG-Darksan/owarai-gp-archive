@@ -2,7 +2,7 @@
 
 **年毎のお笑いグランプリ歴代王者・TOP3と公式YouTubeネタ動画をまとめたWebアーカイブ**
 
-- **公開URL（GitHub Pages）**: https://pg-darksan.github.io/owarai-gp-archive/
+- **公開URL（GitHub Pages）**: https://owarai-gp-archive.hisator-notebook.com/
 - **PR / Sponsor**: [HisatorNotebook](https://hisator-notebook.com/)
 
 ## 収録大会（2001年〜2026年）
